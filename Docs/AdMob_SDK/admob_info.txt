@@ -1,0 +1,72 @@
+================================================================
+RICKSHAW FLEET EMPIRE — AdMob Info (06_AdMob_SDK)
+Unity idle arcade-tycoon | Android Mobile
+Date: 2026-12-04
+================================================================
+
+PLUGIN — MIL GAYA (DOWNLOADED + VERIFIED)
+------------------------------------------
+File:   GoogleMobileAds-v11.7.0.unitypackage
+Path:   06_AdMob_SDK/GoogleMobileAds-v11.7.0.unitypackage
+Size:   1,913,378 bytes (1.9 MB)
+SHA256: ee756ebd8a1dc7c2dcf11026344e064c3b525c74b093f563141e037bd47e4c55
+Source: https://github.com/googleads/googleads-mobile-unity/releases/tag/v11.7.0
+        (official Google Mobile Ads Unity Plugin, v11.7.0, published 2026-11-12)
+Format: .unitypackage (gzip tar — Unity package entries verified)
+Install (Unity): Assets > Import Package > Custom Package >
+        GoogleMobileAds-v11.7.0.unitypackage select karo > Import.
+        Phir Assets > Google Mobile Ads > Settings me App ID dalo (neeche real ID).
+        Unity 2021.3 LTS ya newer + Android Build Support chahiye.
+        (UPM .tgz version bhi usi release page par hai:
+         com.google.ads.mobile-11.7.0.tgz — yahan sirf .unitypackage rakha hai.)
+
+================================================================
+REAL AD UNIT IDs — Farhan ke AdMob account se (2026-12-05, screenshots se liye gaye)
+================================================================
+YE REAL IDs HAIN — Farhan ke AdMob account (shopsnets12@gmail.com) se banaye gaye.
+Inko release build mein use karo. Naye ad units ko ads dikhane mein 1 ghanta lag sakta hai (AdMob notice).
+
+App ID:       ca-app-pub-8429524595311542~7743200479  (REAL)
+Banner:       ca-app-pub-8429524595311542/1868232273  (REAL)
+Rewarded:     ca-app-pub-8429524595311542/6160499375  (REAL)
+Interstitial: ca-app-pub-8429524595311542/6430118802  (REAL)
+Rewarded Interstitial: ca-app-pub-8429524595311542/1077894782  (REAL — AdMob mein 'Rewarded interstitial' unit; AdManager.ShowRewardedInterstitialAd se use hota hai)
+App Open:     (abhi NAHI bana — AdMob mein App Open unit banao, phir yahan likho; test ID hata diya gaya hai)
+
+Source: Farhan ke AdMob account se, 2026-12-05 ko 'Create ad unit' screenshots se.
+
+================================================================
+AD PLACEMENTS (game design — kahan kaunsa ad lagega)
+================================================================
+REWARDED VIDEO (Rewarded — user khud choose karke dekhe, zabardasti nahi):
+  1. Free Instant Cash — "Watch Ad" button dabao > Rs.500 instant cash.
+  2. 2x Earnings 60 sec — ad dekho > 60 seconds ke liye saari kamai double.
+  3. Instant Unlock / Free Driver — naya route ya driver ad dekh kar
+     turant unlock (bina coins kharch kiye).
+  4. Event Surge Doubler — Monsoon / Eid event ke dauran ad dekho >
+     event bonus double ho jaye.
+
+BANNER:
+  5. Banner (bottom) — main game screen ke neeche, hamesha dikhe.
+     Shop / menu screens par banner band rakho taake buttons na dhakein.
+
+INTERSTITIAL:
+  6. Route unlock par — naya route unlock hone ke baad interstitial,
+     COOLDOWN ke saath (har unlock par nahi — kam se kam 2-3 minute ka
+     gap, aur gameplay ke beech mein kabhi nahi, sirf natural break par).
+
+APP OPEN:
+  7. App Open — game khulte hi ek ad (sirf cold start par, har resume par nahi).
+
+RULES (AdMob policy — inka khayal rakho):
+  - Rewarded ad sirf tab dikhao jab user khud "Watch Ad" dabaye.
+  - Banner gameplay buttons ke upar na aaye.
+  - Interstitial gameplay ke beech mein, ya baar-baar, mat dikhao.
+  - Test device par hamesha pehle test IDs se check karo, phir real IDs lagao.
+  - Real IDs milne par: admob_info.txt update karo aur test IDs hata do.
+
+================================================================
+REAL IDs — MIL GAYE (2026-12-05)
+================================================================
+Farhan ke AdMob account se real App ID, Banner, Interstitial, Rewarded aur Rewarded Interstitial IDs mil gaye aur upar likh diye gaye.
+BAAKI: 'App Open' unit abhi AdMob mein banao, phir uska ID yahan likh dena.

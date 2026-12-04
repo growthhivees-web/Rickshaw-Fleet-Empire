@@ -1,0 +1,30 @@
+Rickshaw Fleet Empire — CREDITS
+================================
+Game ke Settings > Credits screen mein CC-BY wali har cheez ka credit dena ZAROORI hai.
+CC0 ka credit zaroori nahi, phir bhi neeche likha hai.
+
+| Asset | Creator / Author | Source URL | License |
+|---|---|---|---|
+| City Kit (Roads), City Kit (Suburban), Car Kit, Nature Kit, Furniture Kit, Food Kit, Building Kit, Survival Kit, Mini Characters, Blocky Characters, UI Pack, Game Icons, Interface Sounds, UI Audio, Music Jingles, Impact Sounds, Casino Audio, Emotes Pack, Particle Pack | Kenney | https://kenney.nl/assets | CC0 1.0 |
+| Ultimate Animated Character Pack, LowPoly Crops, Ultimate Food, Ultimate Nature | Quaternius | https://quaternius.com | CC0 1.0 |
+| City Builder Bits (buildings, roads, cars, props) | KayKit / Kay Lousberg | https://kaylousberg.itch.io | CC0 1.0 |
+| Gas Station | Alex Safayan | https://poly.pizza/m/7rUkCX-AIR2 | CC-BY 3.0 |
+| Cash register | Poly by Google | https://poly.pizza/m/crXBxFOkCIp | CC-BY 3.0 |
+| Clay pot, water cooler, ceiling fan, motorcycle, wheat field, mountain (Poly Pizza models, Dhaba pack se reuse) | Poly Pizza contributors | https://poly.pizza | CC0 / CC-BY (har model ke liye poly.pizza page dekhein) |
+| Luggage trolley, baggage cart, single-engine airplane, umbrella, hooded lantern, cash counting machine | polyfork.dev | https://polyfork.dev | CC-BY 4.0 |
+| Icons: truck, gas-pump, road | Delapouite | https://game-icons.net | CC-BY 3.0 |
+| Icons: cash, padlock | Lorc | https://game-icons.net | CC-BY 3.0 |
+| Sound effects (horn, engine, rain, thunder, bonus, bells) | vinish.dev | https://vinish.dev/free-sound-effects | CC-BY 4.0 |
+| bgm_city_normal, bgm_menu (music tracks) | Alex Morgan / Krishna Bansuri | https://freemusicarchive.org | CC-BY 4.0 |
+| bgm_event_rush — "Before The World Falls Apart" | Gena Sealov | https://opengameart.org | CC0 1.0 |
+| Rain + thunder ambience | WuxiaScrub / kindland | https://opengameart.org | CC0 1.0 |
+| Fonts: Baloo 2, Fredoka, Poppins, Noto Sans Devanagari | Google Fonts contributors | https://fonts.google.com | SIL OFL 1.1 |
+| Game logo, app icon, title background, HUD icons, route icons (02_2D_UI_And_Logo mein generated images) | Is game ke liye banaye gaye (AI-generated) | — | No attribution needed |
+
+PENDING — abhi download NAHI hua, credit tab dena jab download ho:
+| Asset | Creator / Author | Source URL | License |
+|---|---|---|---|
+| "Autorikshaw - Indian Tuk Tuk" (rickshaw_standard.fbx) | bhagathartworks | https://sketchfab.com/3d-models/autorikshaw-indian-tuk-tuk-5775d012693741008acff9dad410e92d | CC-BY 4.0 |
+
+Credit text (copy kar ke Credits screen mein lagayein):
+"3D models: Kenney (CC0), Quaternius (CC0), KayKit (CC0). Icons from game-icons.net — truck, gas-pump & road by Delapouite, cash & padlock by Lorc, CC-BY 3.0. Sound effects by vinish.dev, CC BY 4.0. Music: Alex Morgan, CC BY 4.0. Poly Pizza models CC-BY as listed in credits.txt. Models by polyfork.dev, CC BY 4.0."
