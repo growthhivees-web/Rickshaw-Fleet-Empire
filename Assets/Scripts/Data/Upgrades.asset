@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1b2c3d4e5f64789a1b2c3d4e5f60033, type: 3}
+  m_Name: Turbo Engine
+  m_EditorClassIdentifier:
+  upgradeName: Turbo Engine
+  description: Rickshaw ki speed 20% barhata hai.
+  type: 1
+  level: 0
+  maxLevel: 5
+  cost: 500
+  effectValue: 0.2
+--- !u!114 &11400002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1b2c3d4e5f64789a1b2c3d4e5f60033, type: 3}
+  m_Name: Comfort Seats
+  m_EditorClassIdentifier:
+  upgradeName: Comfort Seats
+  description: Har ride ka fare 15% barhata hai.
+  type: 0
+  level: 0
+  maxLevel: 5
+  cost: 400
+  effectValue: 0.15
+--- !u!114 &11400004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1b2c3d4e5f64789a1b2c3d4e5f60033, type: 3}
+  m_Name: Garage Expansion
+  m_EditorClassIdentifier:
+  upgradeName: Garage Expansion
+  description: Fleet mein 1 extra rickshaw ki jagah deta hai.
+  type: 2
+  level: 0
+  maxLevel: 3
+  cost: 1000
+  effectValue: 1
+--- !u!114 &11400006
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1b2c3d4e5f64789a1b2c3d4e5f60033, type: 3}
+  m_Name: Express Route Permit
+  m_EditorClassIdentifier:
+  upgradeName: Express Route Permit
+  description: Airport route ka fare 25% barhata hai.
+  type: 3
+  level: 0
+  maxLevel: 3
+  cost: 1500
+  effectValue: 0.25

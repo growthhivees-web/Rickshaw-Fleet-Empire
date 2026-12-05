@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1b2c3d4e5f64789a1b2c3d4e5f60011, type: 3}
+  m_Name: Bada Bazaar Market
+  m_EditorClassIdentifier:
+  routeName: Bada Bazaar Market
+  startPoint: Bada Bazaar
+  endPoint: Market Chowk
+  distanceKm: 2
+  baseFare: 50
+  unlockCost: 0
+  requiredLevel: 1
+  zoneColor: {r: 0.95, g: 0.55, b: 0.15, a: 1}
+--- !u!114 &11400002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1b2c3d4e5f64789a1b2c3d4e5f60011, type: 3}
+  m_Name: City University Campus
+  m_EditorClassIdentifier:
+  routeName: City University Campus
+  startPoint: City Chowk
+  endPoint: University Gate
+  distanceKm: 5
+  baseFare: 120
+  unlockCost: 5000
+  requiredLevel: 2
+  zoneColor: {r: 0.2, g: 0.5, b: 0.9, a: 1}
+--- !u!114 &11400004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1b2c3d4e5f64789a1b2c3d4e5f60011, type: 3}
+  m_Name: Metro International Airport
+  m_EditorClassIdentifier:
+  routeName: Metro International Airport
+  startPoint: City Centre
+  endPoint: Airport Terminal
+  distanceKm: 12
+  baseFare: 300
+  unlockCost: 25000
+  requiredLevel: 4
+  zoneColor: {r: 0.25, g: 0.75, b: 0.35, a: 1}

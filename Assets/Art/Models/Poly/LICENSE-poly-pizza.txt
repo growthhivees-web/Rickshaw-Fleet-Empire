@@ -1,0 +1,30 @@
+POLY PIZZA (poly.pizza) — LICENSE NOTES
+=========================================
+Date: 2026-12-04
+Source: Dhaba-Highway-Tycoon-Asset-Pack.zip ke andar pehle se
+maujud Poly Pizza GLB models (reuse). Un ka manifest us pack mein
+tha (Models/poly-pizza/manifest.json).
+
+Is part mein use:
+  - Traffic_Optional/Poly_Pizza/motorcycle.glb
+      "Cartoony Purple Motorcycle" by AliceCassie
+      Page: https://poly.pizza/m/j20srJUjpB
+      License: CC0 1.0
+  - Garage_Hub/Poly_Pizza/gas-station.glb
+      "Gas Station" by Alex Safayan
+      Page: https://poly.pizza/m/7rUkCX-AIR2
+      License: CC-BY 3.0 — credit: Alex Safayan
+  - Zones/Market/Poly_Pizza/clay-pot.glb
+      "Pot" by Quaternius
+      Page: https://poly.pizza/m/Olu4b0aiiY
+      License: CC0 1.0
+  - Event_Props/Poly_Pizza/cash-register.glb
+      "Cash register" by Poly by Google
+      Page: https://poly.pizza/m/crXBxFOkCIp
+      License: CC-BY 3.0 — credit: Poly by Google
+
+NOTE: Poly Pizza ki search API (api.poly.pizza) 2026-12-04 ko
+API key maang rahi thi, is liye naye models (tuk tuk, money stack,
+lantern, crescent moon, star, market stall) Poly Pizza se NAHI
+mile. Jo mile woh Polyfork.dev se liye (Event_Props/Polyfork,
+Zones/Airport/Polyfork) — un ki license notes un folders mein hain.

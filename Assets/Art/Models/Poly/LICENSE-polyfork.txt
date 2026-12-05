@@ -1,0 +1,25 @@
+POLYFORK.DEV — LICENSE NOTE
+============================
+Date: 2026-12-04
+Source: https://polyfork.dev (free low-poly GLB catalog, no signup,
+direct CDN download, no login).
+
+Is folder mein:
+  - luggage-trolley-0bb740.glb
+      "Luggage Trolley", 996 triangles, station luggage trolley
+      Page: https://polyfork.dev/asset/luggage-trolley-0bb740
+  - baggage-cart-b1bb82.glb
+      "Baggage Cart", 2,348 triangles, covered baggage cart
+      Page: https://polyfork.dev/asset/baggage-cart-b1bb82
+  - airplane_single_engine.glb
+      "Single-Engine Light Aircraft", 3,753 triangles,
+      8 m long, animated parts (propeller, doors, wheels)
+      Page: https://polyfork.dev/asset/single-engine-light-aircraft-24478f
+
+License (har model page par likha hai):
+  "Commercial use: games, apps, client work, anything, no
+  attribution required. The mesh files are also CC BY 4.0:
+  share or resell them with a credit."
+Is manifest mein in ko CC-BY 4.0 mana gaya hai (safe side):
+credit line — "Models by polyfork.dev, CC BY 4.0".
+GLB files vertex-colored hain (koi texture file nahi).
