@@ -1,0 +1,42 @@
+# Rickshaw Fleet Empire — Android APK build (Self-Hosted Windows Runner)
+#
+# Ye workflow GitHub ki machine par NAHI chalta, tumhare apne PC par chalta hai.
+# Is liye UNITY_LICENSE secret ki zaroorat nahi hai - PC par Unity Hub pehle se
+# signed-in hai aur Personal license active hai.
+#
+# Zaroori:
+# - PC par Unity 2022.3.50f1 + Android Build Support install ho
+# - GitHub self-hosted runner install ho aur chal raha ho (run.cmd khula ho)
+# - Assets/Editor/BuildAndroid.cs project mein ho
+#
+# Security: Ye workflow sirf main branch par push aur manual run par chalta hai,
+# pull request par NAHI, kyunki runner tumhara personal PC hai.
+
+name: Build Android APK (Self-Hosted)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build-android:
+    name: Build Android APK
+    runs-on: [self-hosted, Windows, X64]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build APK with local Unity 2022.3
+        shell: powershell
+        run: |
+          & "C:\Program Files\Unity\Hub\Editor\2022.3.50f1\Editor\Unity.exe" -batchmode -nographics -quit -projectPath "${{ github.workspace }}" -executeMethod BuildAndroid.BuildAndroidAPK -logFile build.log
+          if ($LASTEXITCODE -ne 0) { Get-Content build.log -Tail 200; exit $LASTEXITCODE }
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: RickshawFleetEmpire-APK
+          path: build/Android
+          if-no-files-found: error
+          retention-days: 30
